@@ -12,7 +12,7 @@ John join Saturday? Meet the person who can manufacture your first run? How was 
 the right strangers, because that is the smallest honest test of the mechanism; the same search answers "who is hiring",
 "who else here works on what I work on", and "where should I be on Thursday".
 
-- Live demo: https://98-93-7-42.sslip.io · Video (4:55): https://youtu.be/6z-dz7ywshY · License: MIT · Strands Agents SDK, Amazon Bedrock, Amazon Bedrock AgentCore · Everyday Agents track
+-  · License: MIT · Strands Agents SDK, Amazon Bedrock, Amazon Bedrock AgentCore · Everyday Agents track
 - Architecture: [`docs/architecture.png`](docs/architecture.png)
 
 
