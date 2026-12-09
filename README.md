@@ -12,9 +12,6 @@ John join Saturday? Meet the person who can manufacture your first run? How was 
 the right strangers, because that is the smallest honest test of the mechanism; the same search answers "who is hiring",
 "who else here works on what I work on", and "where should I be on Thursday".
 
-**Three minutes:** the proof point below, the [video](https://youtu.be/6z-dz7ywshY) (4:55), then "Honest limits" at the end. **Ten:** add the live site's four network views.
-*Every screen in the video is the live deployment on 13 September; the model path it names, Claude through Amazon Bedrock with a documented fallback, is what runs today (the fallback is in use while Bedrock refuses the account; see [docs/LIMITS.md](docs/LIMITS.md)).*
-
 - Live demo: https://98-93-7-42.sslip.io · Video (4:55): https://youtu.be/6z-dz7ywshY · License: MIT · Strands Agents SDK, Amazon Bedrock, Amazon Bedrock AgentCore · Everyday Agents track
 - Architecture: [`docs/architecture.png`](docs/architecture.png)
 
